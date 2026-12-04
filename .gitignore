@@ -1,0 +1,17 @@
+# local environment and rebuildable output
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+build/
+
+# large or third-party material kept outside version control:
+# save copies and original game files, downloaded mod archives, upstream editors (see README.md)
+backups/
+mods/
+sources/
+
+# per-launch or bulky generated data
+data/cache/
+data/test-save/*.npy
+data/test-save/player_objs.txt
