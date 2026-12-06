@@ -1,5 +1,7 @@
 # What FM editors can change: checklist for the macOS FM26 live editor
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Survey date 2026-12-04. Desk research only; nothing here touched the running game.
 Target: FM26 26.3.2+2329565, macOS Apple Silicon, `game_plugin` (see `docs/verified.md`).
 

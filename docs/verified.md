@@ -1,8 +1,10 @@
 # Verified facts: FM26 on macOS (Apple Silicon)
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Everything here was checked against the live game. Unverified ideas go in `docs/candidates/`; move a fact here only after a live check, and record the witness (who or what it was checked on).
 
-Build: FM26 26.3.2+2329565, macOS, Apple Silicon.
+Build: FM26 26.3.2+2329565 (macOS, Apple Silicon). Project on hiatus since 2026-12-06: nothing here has been checked against any later build.
 `MB` below = load address of the `game_plugin` image (see `fmmem.Game.module("game_plugin")`). Addresses of objects change every launch; offsets and vtable RVAs do not.
 
 ## Access

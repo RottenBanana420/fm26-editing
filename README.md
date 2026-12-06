@@ -1,24 +1,29 @@
-# FM26 editing workspace
+# FM26 editing (on hiatus)
 
-Game build on this Mac: 26.3.2+2329565 (Apple Silicon, launched from /Applications/fm.app).
-Save folder: ~/Library/Application Support/Sports Interactive/Football Manager 26/games/
+**Status: on hiatus since 2026-12-06.** The game is no longer installed and nothing is being worked on. The code and notes are left as they were, in case I pick this up again.
 
-## sources/fm-editor  (barak14/fm-editor, GPL-3.0, Rust, downloaded 2026-12-04)
-Live memory editor for FM24/26/27. Windows + Linux only.
-Why kept: FM26 is its main target and it maps build 26.3.2+2329565, the same build as on this Mac.
-Player/staff/club field offsets and value encodings: src/fields/, docs/fm26/memory-layout.md.
+This was a leisure project: a small command-line live editor for my own single-player Football Manager 26 career on macOS (Apple Silicon). It reads and writes the running game's memory through an in-game plugin. It is unfinished, it is not a product, and it is not maintained.
 
-## sources/Football-Manager-27-Editor  (Jackhamerp24, GPL-3.0, C#/.NET 10, downloaded 2026-12-04)
-Live memory editor for FM27 only, but it has a working macOS Apple Silicon backend:
-- src/Fm27Editor.Core/Memory/       mach_vm read/write
-- src/Fm27Editor.Core/Game/MacPluginSetup.cs   in-game dylib loaded via DYLD_INSERT_LIBRARIES (works with SIP on)
-- src/Fm27Editor.Tools  `newbuild --layout macos`  scans a new game build for offsets
-Why kept: it shows how to reach FM's memory on a Mac.
+## Before you use any of this
+- Every offset here was checked only on build **26.3.2+2329565** (macOS, Apple Silicon). Any other build will probably differ, and a wrong write can crash the game or damage a save. Back up your saves first.
+- It is meant for offline single-player careers only. Do not use it in online or multiplayer modes.
+- No game files, game data, save files or mod files are in this repository. You need your own legitimately purchased copy of the game.
+- Not affiliated with or endorsed by Sports Interactive or SEGA. "Football Manager" is their trademark, used here only to say which game this works with.
 
-## Discarded
-- jal-co/FMMLoader-26: a mod manager (graphics, editor data, skins), not a save editor. Use its release app if you want mods: https://github.com/justinlevinedotme/FMMLoader-26/releases/latest
-- FmStudio26/FMStudio26: screenshots and a README only. No source code, no licence, Windows only.
+## Layout
+- `fm.py`: the command line (`fm.py help`). Dry run by default; `--write` applies, after a snapshot and with read-back.
+- `fmlib/`: plugin client, memory search, offsets (`layout.py`), player/staff index, edit engine.
+- `tools/`: a fallback attribute freezer and the older one-off scripts.
+- `docs/`: `verified.md` (offsets checked against the live game), `candidates/` (unverified research), `recipes.md`, `capabilities.md`, `next-steps.md` (where it stopped).
+- `CLAUDE.md`: working notes for the coding agent used during the project.
 
-## Working Mac editor
-Setup: clone the two editors above into `sources/`, run `./build-plugin.sh`, and create `.venv` with numpy. `./launch-fm26-with-editor.sh` starts FM26 with the plugin; then `.venv/bin/python -I fm.py help`.
-Start with CLAUDE.md (layout, rules), docs/next-steps.md (plan), docs/verified.md (proven offsets), docs/recipes.md (how-tos).
+Kept on my machine only, not in the repository: snapshots of game records, edit logs, per-save data, save backups, mods and the upstream sources below.
+
+## Setup (if resuming)
+The in-game plugin is built from an upstream project that is not included here:
+1. Clone [Jackhamerp24/Football-Manager-27-Editor](https://github.com/Jackhamerp24/Football-Manager-27-Editor) into `sources/`. Optionally clone [barak14/fm-editor](https://github.com/barak14/fm-editor) there as well, for reference.
+2. `./build-plugin.sh`, then create `.venv` with numpy.
+3. `./launch-fm26-with-editor.sh` starts the game with the plugin (set `FM_APP` if the app is not at `/Applications/fm.app`), load a save, then `.venv/bin/python -I fm.py status`.
+
+## Credits and licence
+The macOS memory-access method and many offsets come from two GPL-3.0 projects: Football-Manager-27-Editor (Jackhamerp24) and fm-editor (barak14). This repository is therefore also released under the GPL-3.0 (see `LICENSE`).

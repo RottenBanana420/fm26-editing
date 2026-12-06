@@ -12,6 +12,10 @@ SAVES = os.path.expanduser("~/Library/Application Support/Sports Interactive/Foo
 FREEZE_LIST = os.path.join(DATA, "freeze_list.json")
 EDIT_LOG = os.path.join(LOGS, "edits.jsonl")
 
+# data/ and logs/ are gitignored, so a fresh clone starts without them.
+for _d in (CACHE, LOGS):
+    os.makedirs(_d, exist_ok=True)
+
 
 def snapshot_dir():
     """snapshots/<YYYY-MM-DD>/, created on demand."""

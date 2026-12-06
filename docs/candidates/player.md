@@ -1,5 +1,7 @@
 # Player field candidates: FM26 26.3.2 macOS (unverified)
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Offline prediction from source only (no live reads). Move a row to `docs/verified.md` only after a live check.
 
 ## Why the predictions are FM27 Mac offsets unchanged

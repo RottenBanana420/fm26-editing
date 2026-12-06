@@ -1,8 +1,17 @@
-# Next steps (updated 2026-12-04)
+# Next steps (updated 2026-12-06)
+
+## Status: on hiatus (since 2026-12-06)
+The project is paused. FM26 was uninstalled from this Mac on 2026-12-06, together with its saves (the main playthrough and the test save), so the checks under "Waiting on the user" can no longer be done and are left as a record. Nothing is in progress.
+
+### Resuming
+1. Reinstall the game and note its build. If it is not 26.3.2+2329565, treat every offset in `verified.md` and `fmlib/layout.py` as a candidate until checked live again (the FM27 editor's `newbuild --layout macos` tool can rescan a build).
+2. Clone the upstream editors into `sources/` and rebuild the plugin (README.md, "Setup").
+3. Start a new test save before editing anything; the old save labels in `data/saves.json` no longer match any save.
+4. Then pick up "Build next" below.
 
 Read this first when the user says "continue" or asks what is next. Facts live in `verified.md`; edits to the main save in `main-save-log.md`.
 
-## Waiting on the user (checks in the game)
+## Waiting on the user (checks in the game; open when the project paused)
 1. **Staff freeze**: after ~1 month in the main save, user sends a coach's profile (e.g. Marcus Sorg). Compare with `snapshots/2026-12-04/staff-20261204-090949/`. If the 56 staff kept all 20s, move staff+0x1FA bit 0x20 from candidate to verified.md; if not, use the freezer fallback for staff.
 2. **Araujo and Bernal** (main save, not frozen): after a month, check how much the game trimmed them back to CA 180 and whether they are growing towards PA 200.
 3. **Position/Role familiarity**: area 6 and role entries written 2026-12-04. User checks the two Position/Role bars; full → mark CONFIRMED in verified.md.

@@ -15,3 +15,10 @@ sources/
 data/cache/
 data/test-save/*.npy
 data/test-save/player_objs.txt
+
+# local only: game data and personal play history (not for publishing)
+snapshots/
+data/
+logs/
+docs/mods.md
+docs/main-save-log.md

@@ -1,5 +1,7 @@
 # Candidates: club, team, finance, world, human manager (FM26 26.3.2 macOS)
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Offline research only, from source code, without the live game. Nothing here is verified. Verify each row live, then move it to `verified.md` with its witness.
 
 Sources:

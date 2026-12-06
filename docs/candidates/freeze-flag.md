@@ -1,5 +1,7 @@
 # Candidate: FM's own "Freeze Attributes" person flag (macOS FM26 26.3.2)
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Status: UNVERIFIED. Web research done 2026-12-04; nothing here was checked against the live game.
 Goal: set the game's own freeze flag on a player so FM itself stops changing his attributes, and the setting is saved with the career.
 

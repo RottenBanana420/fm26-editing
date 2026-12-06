@@ -1,5 +1,7 @@
 # Recipes
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Everything runs from the project root: `.venv/bin/python -I fm.py <command>`. Dry run by default; `--write` applies. Players by name ("Yamal", "Marc Bernal", accents optional) or `uid:<n>`.
 
 ## fm.py

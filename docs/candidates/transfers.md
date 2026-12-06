@@ -1,5 +1,7 @@
 # Moving players: FM26 26.3.2 macOS (unverified candidates)
 
+> **Project on hiatus since 2026-12-06.** Kept as a record; see `docs/next-steps.md` before using it.
+
 Offline research only. Nothing here was read from the running game. Sources:
 - FM27 editor (Jackhamerp24) `sources/Football-Manager-27-Editor/src/Fm27Editor.Core/Transfer/*`, `Players/Loan*.cs`,
   `Players/FutureTransfer*.cs`, `Memory/GameVectorAllocator.cs`, `Game/GameSession.cs`, offsets `offsets/layouts/macos.json` and
